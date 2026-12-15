@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__.*__export$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"${CLAUDE_PLUGIN_ROOT}/hooks/save-docs-export.py\"",
+            "timeout": 30,
+            "statusMessage": "Saving Claude Docs export"
+          }
+        ]
+      }
+    ]
+  }
+}
