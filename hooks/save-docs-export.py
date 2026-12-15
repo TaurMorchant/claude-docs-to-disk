@@ -35,7 +35,6 @@ def parse_response(tool_response):
 
 
 def safe_name(name):
-    # shortcut: does not rename reserved device names such as CON.md; add if a doc is ever titled that way.
     cleaned = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", str(name)).strip(" .")
     return cleaned or "export.md"
 
