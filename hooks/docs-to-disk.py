@@ -99,5 +99,5 @@ if __name__ == "__main__":
         sys.exit(main())
     except Exception as exc:  # leave the original tool output untouched so nothing is lost
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")  # a pipe on Windows defaults to the ANSI code page
-        print(f"save-docs-export: {exc}", file=sys.stderr)
+        print(f"docs-to-disk: {exc}", file=sys.stderr)
         sys.exit(1)

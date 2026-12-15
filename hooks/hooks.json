@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -I \"${CLAUDE_PLUGIN_ROOT}/hooks/save-docs-export.py\"",
+            "command": "python -I \"${CLAUDE_PLUGIN_ROOT}/hooks/docs-to-disk.py\"",
             "timeout": 30,
             "statusMessage": "Saving Claude Docs export"
           }

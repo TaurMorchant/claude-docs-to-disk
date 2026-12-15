@@ -1,4 +1,4 @@
-"""Tests for hooks/save-docs-export.py, run as Claude Code runs it: a process fed the hook input on stdin."""
+"""Tests for hooks/docs-to-disk.py, run as Claude Code runs it: a process fed the hook input on stdin."""
 import base64
 import importlib.util
 import io
@@ -11,7 +11,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-SCRIPT = Path(__file__).resolve().parent.parent / "hooks" / "save-docs-export.py"
+SCRIPT = Path(__file__).resolve().parent.parent / "hooks" / "docs-to-disk.py"
 BODY = "# Заголовок\n\nКириллица.\n".encode("utf-8")
 SAVED_NAME = "Док_ план [tab-1].md"
 DROP = object()
@@ -36,7 +36,7 @@ def as_content_blocks(result):
 
 
 def load_hook_module():
-    spec = importlib.util.spec_from_file_location("save_docs_export", SCRIPT)
+    spec = importlib.util.spec_from_file_location("docs_to_disk", SCRIPT)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module

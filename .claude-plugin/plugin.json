@@ -1,5 +1,5 @@
 {
-  "name": "save-docs-export",
+  "name": "docs-to-disk",
   "version": "0.1.0",
   "description": "Saves Claude Docs Markdown and text exports to claude-docs/ in the project and shows Claude only the saved path instead of the base64 file.",
   "keywords": ["claude-docs", "export", "markdown", "hooks"]

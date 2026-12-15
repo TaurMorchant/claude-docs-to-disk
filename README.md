@@ -1,4 +1,4 @@
-# save-docs-export
+# docs-to-disk
 
 Export Claude Docs to Markdown files without spending your context window on them.
 
@@ -15,13 +15,13 @@ Requires Claude Code with the Claude Docs connector, and Python 3 on `PATH` as `
 
    ```text
    /plugin marketplace add <owner>/<repo>
-   /plugin install save-docs-export@save-docs-export
+   /plugin install docs-to-disk@docs-to-disk
    ```
 
 2. Add this line to `~/.claude/CLAUDE.md`, so Claude exports a document after each change:
 
    ```markdown
-   After a Claude Docs document is created or changed, apply the `save-docs-export:export-claude-docs` skill.
+   After a Claude Docs document is created or changed, apply the `docs-to-disk:export-claude-docs` skill.
    ```
 
 3. Start a new session. Plugins load when a session starts.
@@ -46,10 +46,4 @@ The metadata keeps the export's `notes`, so Claude can still tell you what the e
   session.
 - `python` is not on `PATH` for the shell that runs hooks.
 - The hook failed, for example because it could not write the file. Claude Code reports a hook error that starts with
-  `save-docs-export:`.
-
-## Development
-
-```bash
-PYTHONIOENCODING=utf-8 python -m unittest discover -s tests
-```
+  `docs-to-disk:`.

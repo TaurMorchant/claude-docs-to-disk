@@ -1,13 +1,13 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "save-docs-export",
-  "description": "Marketplace for the save-docs-export plugin.",
+  "name": "docs-to-disk",
+  "description": "Marketplace for the docs-to-disk plugin.",
   "owner": {
     "name": "Vladislav Larkin"
   },
   "plugins": [
     {
-      "name": "save-docs-export",
+      "name": "docs-to-disk",
       "description": "Saves Claude Docs Markdown and text exports to claude-docs/ in the project and shows Claude only the saved path.",
       "source": "./",
       "category": "productivity"
