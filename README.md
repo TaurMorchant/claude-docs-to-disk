@@ -14,7 +14,7 @@ Requires Claude Code with the Claude Docs connector, and Python 3 on `PATH` as `
 1. Install the plugin:
 
    ```text
-   /plugin marketplace add <owner>/<repo>
+   /plugin marketplace add TaurMorchant/claude-docs-to-disk
    /plugin install docs-to-disk@docs-to-disk
    ```
 

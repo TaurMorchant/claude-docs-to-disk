@@ -3,7 +3,7 @@
   "name": "docs-to-disk",
   "description": "Marketplace for the docs-to-disk plugin.",
   "owner": {
-    "name": "Vladislav Larkin"
+    "name": "TaurMorchant"
   },
   "plugins": [
     {
